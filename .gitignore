@@ -1,0 +1,14 @@
+# Machine-private notes (usernames, free-space logs, real paths)
+reference.local.md
+*.local.md
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+logs/
