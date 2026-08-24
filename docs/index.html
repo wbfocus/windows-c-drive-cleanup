@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>windows-c-drive-cleanup</title>
+  <meta name="description" content="Cursor Agent Skill — safe Windows C: drive cleanup" />
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5; color: #1f2328; }
+    a { color: #0969da; }
+    .muted { color: #656d76; font-size: 0.95rem; }
+  </style>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      if (params.get('noredirect') === '1') return;
+
+      var lang = (navigator.languages && navigator.languages[0]) || navigator.language || 'en';
+      var zh = /^zh\b/i.test(String(lang));
+      var base = 'https://github.com/wbfocus/windows-c-drive-cleanup/blob/master/';
+      location.replace(zh ? base + 'README.zh-CN.md' : base + 'README.md');
+    })();
+  </script>
+</head>
+<body>
+  <h1>windows-c-drive-cleanup</h1>
+  <p class="muted">Detecting browser language and opening the matching README…</p>
+  <p>
+    <a href="https://github.com/wbfocus/windows-c-drive-cleanup/blob/master/README.zh-CN.md">简体中文</a>
+    ·
+    <a href="https://github.com/wbfocus/windows-c-drive-cleanup/blob/master/README.md">English</a>
+    ·
+    <a href="https://github.com/wbfocus/windows-c-drive-cleanup">Repository</a>
+  </p>
+  <p class="muted">If you are not redirected, pick a language above. Add <code>?noredirect=1</code> to stay on this page.</p>
+</body>
+</html>

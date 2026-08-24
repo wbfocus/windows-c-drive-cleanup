@@ -1,5 +1,11 @@
 # windows-c-drive-cleanup
 
+**English** | [简体中文](./README.zh-CN.md)
+
+> Prefer automatic language? Open the docs site:  
+> https://wbfocus.github.io/windows-c-drive-cleanup/  
+> (Chinese browsers → Chinese README; others → English)
+
 Cursor **Agent Skill** for safely reclaiming disk space on Windows **C:**.
 
 Scan first, classify **Safe / Ask / Never**, require explicit approval before deletes, prefer moving bulky tool caches to a data drive via junctions, and use [PatchCleaner](https://www.homedev.com.au/free/patchcleaner) (GUI) for orphaned Windows Installer packages—never hand-delete `C:\Windows\Installer`.
@@ -21,7 +27,7 @@ windows-c-drive-cleanup/
   scripts/README.md
 ```
 
-Restart Cursor or reload skills if needed, then ask the agent something like「帮我清理 C 盘」.
+Restart Cursor or reload skills if needed, then ask the agent something like: “Help me clean up the C: drive.”
 
 ## What it does / does not do
 
@@ -36,9 +42,19 @@ Restart Cursor or reload skills if needed, then ask the agent something like「�
 
 This repository is meant to be shared. Keep **machine-specific** notes (real usernames, exact free-space history, private project paths) in a local gitignored file such as `reference.local.md`—see `.gitignore`.
 
+## Language / docs site
+
+| File | Audience |
+|------|----------|
+| [README.md](./README.md) | English (also what GitHub shows on the repo home page) |
+| [README.zh-CN.md](./README.zh-CN.md) | Simplified Chinese |
+| [Docs site](https://wbfocus.github.io/windows-c-drive-cleanup/) | Picks CN/EN from browser language |
+
+> Note: `github.com/.../windows-c-drive-cleanup` always renders `README.md`. Browser-based switching is provided by the docs site above.
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 [wbfocus](https://github.com/wbfocus).
 
 ## Disclaimer
 
